@@ -1,0 +1,5 @@
+# Development tooling for StavkiBot.
+# The application itself uses only the Python standard library, so it has no
+# runtime dependencies. These packages are for linting and testing.
+pytest==9.1.1
+ruff==0.16.1
